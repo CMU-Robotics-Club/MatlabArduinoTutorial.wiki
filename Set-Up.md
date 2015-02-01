@@ -1,0 +1,2 @@
+1. Install Matlab: http://www.cmu.edu/computing/software/all/matlab/
+2. Install Matlab Arduino Package. You may need to create a mathworks account (recommended to use your CMU email): http://www.mathworks.com/hardware-support/arduino-matlab.html
