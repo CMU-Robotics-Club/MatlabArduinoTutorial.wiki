@@ -12,3 +12,10 @@ Each person gets:
 # Preparation
 - Solder headers onto accelerometer
 - Download matlab
+
+# TODO
+- Order arduinos
+- Order accelerometers
+- 5 people worth
+- Write example script
+- Grab diagrams for freq domain explanation
